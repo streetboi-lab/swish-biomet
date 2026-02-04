@@ -1,0 +1,69 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #1a3c66;
+    background: #f5f7fa;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.search-bar {
+    padding: 5px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.specialty-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.specialty-section h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.specialty-section p {
+    font-size: 16px;
+    margin-bottom: 20px;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.specialty-buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.specialty-btn {
+    display: block;
+    width: 80%;
+    max-width: 300px;
+    padding: 15px;
+    margin: 10px 0;
+    background: #1a3c66;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 18px;
+}
+
+.specialty-btn:hover {
+    background: #15355a;
+}

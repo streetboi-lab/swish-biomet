@@ -1,0 +1,118 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+}
+
+.section {
+    width: 90%;
+    max-width: 800px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin: 40px 0;
+    text-align: center;
+}
+
+.section-image {
+    width: 100%;
+    height:auto;
+    display: block;
+}
+
+.text-content {
+    padding: 30px 40px;
+    line-height: 1.8;
+    font-size: 1.2rem;
+}
+
+.text-content p {
+    margin: 20px 0;
+}
+
+.profile-section {
+    background-color: #f5f0f5;
+    position: relative;
+}
+
+.profile-image {
+    width: 500px;
+    height: 550px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-top: 100px;
+    border: 8px solid white;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.name {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 20px 0 10px;
+}
+
+.title {
+    font-size: 1.4rem;
+    color: #1a3c66;
+    margin-bottom: 30px;
+}
+
+.quote {
+    font-size: 1.3rem;
+    font-style: italic;
+    line-height: 1.8;
+    margin: 30px 0;
+}
+
+.message-button {
+    display: inline-flex;
+    align-items: center;
+    background-color: #1a3c66;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 20px 0;
+    transition: cubic-bezier(0.6, -0.28, 0.735, 0.045) ;
+    }
+
+.message-button:hover {
+    background-color:rgb(56, 56, 227);
+}
+
+.button-icon {
+    width: 40px;
+    height: 40px;
+    margin-right: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .text-content {
+        padding: 20px;
+        font-size: 1.1rem;
+    }
+    .profile-image {
+        width: 200px;
+        height: 200px;
+        margin-top: 100px;
+    }
+    .name {
+        font-size: 1.8rem;
+    }
+    .quote {
+        font-size: 1.2rem;
+    }
+}
