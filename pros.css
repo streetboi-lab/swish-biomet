@@ -1,0 +1,109 @@
+ body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: white;
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            max-width: 800px;
+            width: 100%;
+        }
+        form {
+            background-color: #003366;
+            padding: 20px;
+            border-radius: 8px;
+        }
+        h1, h2 {
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            font-size: 1.2em;
+            margin-bottom: 8px;
+        }
+        input[type="text"],
+        input[type="email"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: none;
+            border-radius: 4px;
+            box-sizing: border-box;
+            font-size: 1em;
+        }
+        .required {
+            color: white;
+        }
+        .required::before {
+            content: "* ";
+            color: white;
+        }
+        textarea {
+            height: 100px;
+            resize: vertical;
+        }
+        .consent {
+            font-size: 0.9em;
+            line-height: 1.5;
+            margin: 30px 0;
+        }
+        .consent a {
+            color: white;
+            text-decoration: underline;
+        }
+        .submit-btn {
+            background-color: white;
+            color: #003366;
+            padding: 15px 30px;
+            font-size: 1.5em;
+            font-weight: bold;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            display: block;
+            margin: 20px auto 0;
+            text-align: center;
+        }
+        .submit-btn::after {
+            content: " →";
+        }
+        .notification {
+            background-color: #003366;
+            text-align: center;
+            padding: 50px 20px;
+            margin-top: 40px;
+        }
+        .notification h1 {
+            font-size: 3em;
+            line-height: 1.2;
+        }
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+            .notification h1 {
+                font-size: 2.5em;
+            }
+            label {
+                font-size: 1.1em;
+            }
+            .submit-btn {
+                font-size: 1.2em;
+                padding: 12px 24px;
+            }
+        }
+        @media (max-width: 480px) {
+            .notification h1 {
+                font-size: 2em;
+            }
+            label {
+                font-size: 1em;
+            }
+        }
